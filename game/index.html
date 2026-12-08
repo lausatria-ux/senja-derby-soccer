@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Derby — Street Final</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stadium">
+  <canvas id="pitch" width="1280" height="720" aria-label="Senja Derby soccer game"></canvas>
+  <section id="toolbar" aria-label="Match controls">
+    <button id="kickoffBtn" type="button">Kick off</button>
+    <button id="pauseBtn" type="button">Pause</button>
+    <label>Match
+      <select id="lengthSelect">
+        <option value="60">1 minute</option>
+        <option value="120" selected>2 minutes</option>
+        <option value="240">4 minutes</option>
+      </select>
+    </label>
+    <label>Opponent
+      <select id="levelSelect">
+        <option value="0.82">Street</option>
+        <option value="1" selected>Derby</option>
+        <option value="1.16">Final</option>
+      </select>
+    </label>
+    <span id="help">WASD move · Shift sprint · Space pass / tackle · Hold mouse or K to shoot · E switch · Q press · M mute</span>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
